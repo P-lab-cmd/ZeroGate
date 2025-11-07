@@ -1,0 +1,269 @@
+Scan for 127.1.1.1 at 2025-07-11 20:47:04:
+  Port 135 | open | msrpc  | Banner: Error: timed out | CVEs: None
+  Port 137 | filtered | netbios-ns  | Banner: N/A | CVEs: None
+  Port 445 | open | microsoft-ds  | Banner: Error: timed out | CVEs: None
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-11 20:53:55:
+  Port 135 | open | msrpc  | Banner: Timeout — service on port 135 didn't respond | CVEs: None | Verdict: NON-VULNERABLE | Reason: No known vulnerabilities found for this version.
+  Port 137 | filtered | netbios-ns  | Banner: netbios-ns service may not respond directly | CVEs: None | Verdict: NON-VULNERABLE | Reason: No known vulnerabilities found for this version.
+  Port 445 | open | microsoft-ds  | Banner: Timeout — service on port 445 didn't respond | CVEs: None | Verdict: NON-VULNERABLE | Reason: No known vulnerabilities found for this version.
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-11 21:10:44 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.0.0.1 at 2025-07-12 14:39:52 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.0.0.1 at 2025-07-12 14:46:23 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-12 14:49:22 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-12 14:55:05 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.0.0.1 at 2025-07-12 15:00:02 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.0.0.1 at 2025-07-12 15:00:54 — Location: Unknown location
+  Port 135 | open | msrpc  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | filtered | netbios-ns  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | open | microsoft-ds  | NON-VULNERABLE | No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 14:43:39 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 14:44:51 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for google.com at 2025-07-13 14:49:55 - Location: London, United Kingdom
+  [ERROR] No scan results returned for google.com. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 15:34:13 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 15:36:06 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 15:36:45 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 192.168.56.1 at 2025-07-13 15:38:07 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 139 | State: open | Service: netbios-ssn  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 192.168.56.1 at 2025-07-13 15:38:07 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 139 | State: open | Service: netbios-ssn  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for google.com at 2025-07-13 16:00:37 - Location: Mountain View, United States
+  [ERROR] No scan results returned for google.com. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 16:01:05 - Location: Untraceable - location not available
+  Port 1 | State: closed | Service: tcpmux  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 16:01:30 - Location: Untraceable - location not available
+  Port 1022 | State: closed | Service: exp2  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 16:01:44 - Location: Untraceable - location not available
+  Port 999 | State: closed | Service: garcon  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 16:02:33 - Location: Untraceable - location not available
+  Port 9 | State: closed | Service: discard  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-13 16:03:10 - Location: Untraceable - location not available
+  Port 6 | State: closed | Service:   | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-14 09:31:00 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-14 09:31:00 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-07-14 09:31:06 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-08-12 19:20:31 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.0.0.1 at 2025-08-12 19:21:05 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 8.8.8.8 at 2025-08-12 19:23:02 - Location: Ashburn, United States
+  Port 53 | State: open | Service: tcpwrapped  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 443 | State: open | Service: https  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 853 | State: open | Service: domain  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for google.com at 2025-08-12 19:26:54 - Location: Los Angeles, United States
+  [ERROR] No scan results returned for google.com. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 192.168.56.1 at 2025-08-12 19:39:22 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 139 | State: open | Service: netbios-ssn  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for google.com at 2025-08-12 19:41:41 - Location: Los Angeles, United States
+  [ERROR] No scan results returned for google.com. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-08-12 19:42:13 - Location: Untraceable - location not available
+  Port 1 | State: closed | Service: tcpmux  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-08-12 19:52:24 - Location: Untraceable - location not available
+  Port 1 | State: closed | Service: tcpmux  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 19:53:07 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 19:55:38 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 19:57:34 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 19:59:14 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 20:19:42 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 20:19:44 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 20:27:14 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 20:34:55 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 7.7.7.7 at 2025-08-12 23:13:27 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-10-30 19:54:11 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 at 2025-10-30 19:54:12 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 137 | State: filtered | Service: netbios-ns  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+  Port 445 | State: open | Service: microsoft-ds  | Verdict: NON-VULNERABLE | Reason: No live CVEs detected. | Exploit: No public exploit known
+------------------------------------------------------------
+Scan for 127.1.1.1 (1-1024) at 2025-10-30 20:03:11 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | CVEs: None
+  Port 137 | State: filtered | Service: netbios-ns  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | CVEs: None
+  Port 445 | State: open | Service: microsoft-ds  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | CVEs: None
+------------------------------------------------------------
+Scan for 127.1.1.1 (1-1024) at 2025-10-30 20:03:15 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | CVEs: None
+  Port 137 | State: filtered | Service: netbios-ns  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | CVEs: None
+  Port 445 | State: open | Service: microsoft-ds  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | CVEs: None
+------------------------------------------------------------
+Scan for 127.1.1.1 (1-1024) at 2025-10-30 20:06:24 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 137 | State: filtered | Service: netbios-ns  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 445 | State: open | Service: microsoft-ds  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 127.1.1.1 (1-1024) at 2025-10-30 20:06:29 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 137 | State: filtered | Service: netbios-ns  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 445 | State: open | Service: microsoft-ds  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 127.1.1.1 (1-1024) at 2025-10-30 20:11:53 - Location: Untraceable - location not available
+  Port 135 | State: open | Service: msrpc  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 137 | State: filtered | Service: netbios-ns  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 445 | State: open | Service: microsoft-ds  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 8.8.8.8 (1-1024) at 2025-10-30 20:15:48 - Location: Ashburn, United States
+  Port 53 | State: open | Service: tcpwrapped  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 443 | State: open | Service: https  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 853 | State: open | Service: domain  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 1.1.1.1 (1-1024) at 2025-10-30 20:17:22 - Location: South Brisbane, Australia
+  Port 53 | State: open | Service: domain  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 80 | State: open | Service: http  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 443 | State: open | Service: http  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+  Port 853 | State: open | Service: domain  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 8.8.8.8 (1) at 2025-11-01 09:37:15 - Location: Ashburn, United States
+  Port 1 | State: filtered | Service: tcpmux  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (1) at 2025-11-01 09:38:19 - Location: Whitehall, United States
+  Port 1 | State: filtered | Service: tcpmux  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 09:54:01 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (2) at 2025-11-01 09:58:48 - Location: Whitehall, United States
+  Port 2 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (1) at 2025-11-01 10:04:14 - Location: Whitehall, United States
+  Port 1 | State: filtered | Service: tcpmux  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 10:08:31 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 10:13:17 - Location: Untraceable - geo lookup failed
+  [ERROR] No scan results returned for 7.7.7.7. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 10:15:07 - Location: Untraceable - geo lookup failed
+  [ERROR] No scan results returned for 7.7.7.7. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 10:18:13 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 8.8.8.8 (1) at 2025-11-01 10:27:35 - Location: Ashburn, United States
+  Port 1 | State: filtered | Service: tcpmux  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (2) at 2025-11-01 11:53:59 - Location: Whitehall, United States
+  Port 2 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 11:57:39 - Location: Untraceable - geo lookup failed
+  [ERROR] No scan results returned for 7.7.7.7. Host may be unreachable or blocked.
+------------------------------------------------------------
+Scan for 7.7.7.7 (3) at 2025-11-01 23:05:49 - Location: Whitehall, United States
+  Port 3 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (1) at 2025-11-03 16:18:48 - Location: Whitehall, United States
+  Port 1 | State: filtered | Service: tcpmux  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------
+Scan for 7.7.7.7 (2) at 2025-11-06 22:33:36 - Location: Whitehall, United States
+  Port 2 | State: filtered | Service: compressnet  | Severity: NONE | Reason: No known vulnerabilities, misconfigurations, or EOL versions detected. | Mitigation: Maintain regular patch cycles and monitoring. | CVEs: None
+------------------------------------------------------------

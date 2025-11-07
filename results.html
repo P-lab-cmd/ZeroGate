@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZeroGate Elite Results</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Courier New', monospace;
+      background: linear-gradient(to bottom, #0c0c0c, #1b1b1b);
+      overflow-x: hidden;
+      color: #e6e6e6;
+    }
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -1;
+    }
+    .results-box {
+      max-width: 95%;
+      margin: 40px auto;
+      padding: 40px;
+      background-color: rgba(10, 10, 15, 0.92);
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00ffc8;
+      border: 2px solid #00ffcc;
+      animation: neonGlow 4s infinite;
+    }
+    @keyframes neonGlow {
+      0% { box-shadow: 0 0 5px #00ffc8; }
+      50% { box-shadow: 0 0 20px #00ffc8; }
+      100% { box-shadow: 0 0 5px #00ffc8; }
+    }
+    h2 {
+      color: #00ffe7;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    h3 {
+      font-size: 22px;
+      color: #00ffcc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #0c0c0c;
+      border: 1px solid #444;
+    }
+    th {
+      background-color: #131313;
+      color: #00ffcc;
+      font-size: 15px;
+      padding: 12px;
+      border: 1px solid #333;
+    }
+    td {
+      padding: 10px;
+      background-color: #1a1a1a;
+      border: 1px solid #333;
+      transition: background 0.3s;
+      vertical-align: top;
+    }
+    td:hover {
+      background-color: #222;
+    }
+    .badge {
+      margin: 2px;
+      font-size: 13px;
+    }
+    /* Severity Colors */
+    .severity-CRITICAL {
+      color: #ff0055; /* Hot Pink/Red for severe latency */
+      font-weight: bold;
+      animation: flash 1.5s infinite;
+    }
+    .severity-HIGH {
+      color: #ff4d4d;
+      font-weight: bold;
+    }
+    .severity-MEDIUM {
+      color: #ff9933;
+      font-weight: bold;
+    }
+    .severity-LOW {
+      color: #ffff66;
+      font-weight: bold;
+    }
+    .severity-NONE {
+      color: #4dff4d;
+      font-weight: bold;
+    }
+    .alert {
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .btn-download {
+      background-color: #00ffc8;
+      color: black;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn-download:hover {
+      background-color: #00e0b3;
+      box-shadow: 0 0 10px #00ffc8;
+    }
+    @keyframes flash {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.7; }
+    }
+    /* News Section Styling */
+    .news-section {
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 30px;
+        background-color: rgba(25, 25, 30, 0.7);
+        border: 1px solid #00ffcc;
+    }
+    /* NEW BUTTON STYLE */
+    .btn-lets-see {
+        background-color: #007bff;
+        color: white;
+        font-weight: bold;
+        padding: 10px 20px;
+        transition: 0.3s;
+    }
+    .btn-lets-see:hover {
+        background-color: #0056b3;
+        box-shadow: 0 0 10px #007bff;
+    }
+
+  </style>
+</head>
+<body>
+  <canvas id="matrix"></canvas>
+
+  <div class="container text-center">
+    <div class="results-box">
+      {% with messages = get_flashed_messages() %}
+        {% if messages %}
+          {% for msg in messages %}
+            <div class="alert alert-info">{{ msg }}</div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+
+      <h2>Scan Results for {{ ip }}</h2>
+      <p>Location: {{ geo }}</p>
+      <p>OS Prediction: {{ os }}</p>
+      <p>Scanned Ports: {{ ports }}</p>
+
+      <!-- MODIFIED: PAST SECURITY NEWS & LEAKS SECTION with dynamic search link -->
+      <div class="news-section">
+        <h3> Contextual Leak Check</h3>
+        <p class="text-warning">
+            The automated news lookup can sometimes fail or miss key results.
+            Click below to manually search for public data leaks related to **{{ ip }}**
+        </p>
+
+        <!-- The button uses the target IP/Domain ({{ ip }}) to build a Google search query -->
+        <a href="https://www.google.com/search?q={{ ip }}+security+breach+news"
+           target="_blank"
+           class="btn btn-lets-see">
+            Let's See If This IP/Domain Has Breached?
+        </a>
+        <p class="text-muted mt-2" style="font-size: 14px;">(Opens Google Search in a new tab)</p>
+      </div>
+      <!-- END MODIFIED SECTION -->
+
+      <!-- MAIN VULNERABILITY TABLE -->
+      <table class="table table-bordered table-hover">
+        <thead>
+          <tr>
+            <th>Port</th>
+            <th>State</th>
+            <th>Service</th>
+            <th>Version</th>
+            <th>Banner</th>
+            <th>CVEs</th>
+            <th>Severity</th>
+            <th>Reason</th>
+            <th>Mitigation</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for result in results %}
+            {% if result.error %}
+              <tr><td colspan="9">{{ result.error }}</td></tr>
+            {% else %}
+              <tr>
+                <td>{{ result.port }}</td>
+                <td>{{ result.state }}</td>
+                <td>{{ result.service }}</td>
+                <td>{{ result.version }}</td>
+                <td>{{ result.banner }}</td>
+                <td>
+                  {% if result.cves %}
+                    {% for cve in result.cves %}
+                      <span class="badge bg-danger">{{ cve }}</span><br>
+                    {% endfor %}
+                  {% else %}
+                    No live CVEs
+                  {% endif %}
+                </td>
+                <td class="severity-{{ result.severity }}">{{ result.severity }}</td>
+                <td>{{ result.reason }}</td>
+                <td>{{ result.mitigation }}</td>
+              </tr>
+            {% endif %}
+          {% endfor %}
+        </tbody>
+      </table>
+
+      <!-- REPORT BUTTONS -->
+      <a href="{{ url_for('download_report') }}" class="btn btn-download mt-4 mx-2">
+         Download Full Report (.TXT)
+      </a>
+      <a href="/scanner" class="btn btn-outline-info mt-4 mx-2">Scan Another Target</a>
+      <a href="/welcome" class="btn btn-outline-secondary mt-4 mx-2">Back to Welcome</a>
+    </div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('matrix');
+    const ctx = canvas.getContext('2d');
+    canvas.height = window.innerHeight;
+    canvas.width = window.innerWidth;
+    const letters = 'アァイゥエオカサタナハマヤラワ0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    const fontSize = 14;
+    const columns = canvas.width / fontSize;
+    const drops = Array(Math.floor(columns)).fill(1);
+    function draw() {
+      ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = '#00ff00';
+      ctx.font = fontSize + 'px Courier';
+      for (let i = 0; i < drops.length; i++) {
+        const text = letters.charAt(Math.floor(Math.random() * letters.length));
+        ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+        if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) drops[i] = 0;
+        drops[i]++;
+      }
+    }
+    setInterval(draw, 40);
+  </script>
+</body>
+</html>
